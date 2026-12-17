@@ -1,0 +1,6 @@
+BUILD STATUS — Mob Spawn Controller 1.0
+
+This delivery contains the Gradle/Forge source project, not a compiled/installable JAR.
+The current execution environment has only OpenJDK 21, no Gradle installation, no cached Forge 1.12.2/ForgeGradle artifacts, and outbound DNS/network access is unavailable. Forge 1.12.2 requires a Java 8 toolchain and ForgeGradle dependencies, so producing a real Forge mod JAR here is not possible. A placeholder JAR would not be installable and is intentionally not supplied.
+
+Do not put the project ZIP in the Minecraft mods folder. Build it first with JDK 8 and Gradle 4.10.x as described in README.md. The resulting artifact should be build/libs/MobSpawnController-1.0.jar.
